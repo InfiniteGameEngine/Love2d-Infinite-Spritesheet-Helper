@@ -5,7 +5,7 @@ I have not finished this yet.
 
 I looked up a sprite sheet splitter for love2d, and was shocked one doesn't already exist. Like, this would be a GREAT thing, why hasn't somebody made this already? It's just part of your basic toolkit. So I used a bunch of algorithms to run through a sprite sheet and find all the sprites.
 
-Also about the custom license, I'm really sorry I couldn't upload this under the MIT license. I really wanted to make it open source, but there is a SPECIFIC GROUP THAT KEEPS TAKING DOWN MY FAVORITE PROJECTS! So I made this as legally safe as I possibly could!
+Also about the custom license, I'm really sorry I couldn't upload this under the MIT license. I really wanted to make it open source, but there is a SPECIFIC GROUP THAT KEEPS TAKING DOWN MY FAVORITE PROJECTS! So I made this as legally safe as I possibly could! HOWEVER the FULL source code is available!
 
 # LICENSE
 Copyright (c) 2026 Infinite Game Engine
