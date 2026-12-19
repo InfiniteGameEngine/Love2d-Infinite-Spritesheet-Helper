@@ -62,6 +62,8 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 # Manual:
+(open main.lua and run it with love2d in order to use the program and have a tutorial)
+
 This is the help manual for igeSpritesheetHelper. This class is a mostly non GUI
 programmatic way to detect sprite locations in an uneven sprite sheet, or 
 sprites in a giant folder, and turn the folder into a spritesheet!
