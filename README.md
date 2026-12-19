@@ -141,3 +141,6 @@ style means how should the images be organized?
 1: this means the most common. Rows of images. Easily remakeable. pretty. The default.
 2: this means as small as possible, little space. Not reccommended because the data is hard
 to recreate.
+
+# sources
+https://www.pngfind.com/download/xxJJJR_stick-man-sprite-sheet-png-download-stickman-sprite/
