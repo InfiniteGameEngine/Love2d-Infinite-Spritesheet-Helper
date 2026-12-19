@@ -143,4 +143,5 @@ style means how should the images be organized?
 to recreate.
 
 # sources
+(For the demonstration sprite sheet. I'll try to make my own eventually)
 https://www.pngfind.com/download/xxJJJR_stick-man-sprite-sheet-png-download-stickman-sprite/
